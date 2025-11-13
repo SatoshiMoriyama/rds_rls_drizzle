@@ -1,0 +1,23 @@
+{
+  "name": "rds_rls_drizzle",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "dev:with-where": "tsx src/index-with-where.ts",
+    "dev:set-local": "tsx src/index-set-local.ts",
+    "test:no-session": "tsx src/test-no-session.ts",
+    "db:studio": "drizzle-kit studio"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.44.7",
+    "postgres": "^3.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "drizzle-kit": "^0.31.6",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
